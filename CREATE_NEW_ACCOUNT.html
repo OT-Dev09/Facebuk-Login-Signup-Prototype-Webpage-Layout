@@ -4,18 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CREATE NEW ACCOUNT</title>
+    <link rel="stylesheet" href="/Create_New_Account_Style.css">
+    <style>
+        .age{color: blue; background-color: red; font-size: 30px;}
+        .sex{color: red;background-color: blue;font-size: 30px;}
+    </style>
 </head>
 <center>
 <body>
     <form action="/SUBMITBUTTON.html">
     <label for="">Firstname</label>
-    <input type="text" placeholder="Write your firstname">
+    <input type="text" placeholder="Write your firstname" style="font-size: 15px; font-style: italic;">
     <label for="">Surname</label>
-    <input type="text" placeholder="Write your Surname"><br><br>
+    <input type="text" placeholder="Write your Surname" style="font-size: 15px; font-style: italic;"><br><br>
     <label for="">Age</label>
-    <input type="number" placeholder="Write your age">
+    <input type="number" placeholder="Write your age" class="age">
     <label for="">Sex</label>
-    <input type="text" placeholder="Write your sex"><br><br>
+    <input type="text" placeholder="Write your sex" class="sex"><br><br>
     <label for="">D.O.B</label>
     <input type="date">
     <label for="">Phone Number</label>
@@ -23,8 +28,8 @@
     <p>You may receive notifications from us. <a href="https://Aboutus.com">Learn why we ask for your contact information</a></p><br><br>
     <label for="">Password</label>
     <input type="text" placeholder=""Write your password></input><br><br>
-    <input type="Submit"><br><br><br>
-    <a href="/FACEBOOK_LOGIN&SIGNUP.html">I already have an account</a>
+    <input type="Submit" class="Submit"><br><br><br>
+    <a href="/FACEBOOK_LOGIN&SIGNUP.html" class="a">I already have an account</a>
 
 
     </form>
